@@ -2,8 +2,8 @@
   "name": "pocketbase-superuser-ui",
   "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "type": "module",
